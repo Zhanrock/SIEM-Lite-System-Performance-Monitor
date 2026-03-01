@@ -1,0 +1,25 @@
+Jan 15 08:01:23 webserver sshd[1234]: Failed password for root from 192.168.1.100 port 51234 ssh2
+Jan 15 08:01:25 webserver sshd[1234]: Failed password for root from 192.168.1.100 port 51235 ssh2
+Jan 15 08:01:27 webserver sshd[1234]: Failed password for admin from 192.168.1.100 port 51236 ssh2
+Jan 15 08:01:29 webserver sshd[1234]: Failed password for root from 192.168.1.100 port 51237 ssh2
+Jan 15 08:01:31 webserver sshd[1234]: Failed password for ubuntu from 192.168.1.100 port 51238 ssh2
+Jan 15 08:01:33 webserver sshd[1234]: Failed password for root from 192.168.1.100 port 51239 ssh2
+Jan 15 08:05:00 webserver sshd[1235]: Accepted password for alice from 10.0.0.5 port 48100 ssh2
+Jan 15 08:06:00 webserver sudo[1300]: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/bin/bash
+Jan 15 08:10:00 webserver useradd[1400]: new user: name=backdoor, UID=1001, GID=1001, home=/home/backdoor, shell=/bin/bash
+Jan 15 08:15:00 webserver sshd[1500]: Invalid user oracle from 203.0.113.42 port 22
+Jan 15 08:15:02 webserver sshd[1500]: Invalid user oracle from 203.0.113.42 port 23
+Jan 15 08:15:04 webserver sshd[1500]: Failed password for invalid user oracle from 203.0.113.42 port 24 ssh2
+Jan 15 08:15:06 webserver sshd[1500]: Failed password for invalid user oracle from 203.0.113.42 port 25 ssh2
+Jan 15 08:15:08 webserver sshd[1500]: Failed password for invalid user oracle from 203.0.113.42 port 26 ssh2
+Jan 15 08:20:00 webserver kernel: [12345.678] Out of memory: Kill process 9876 (java) score 900 or sacrifice child
+Jan 15 08:25:00 webserver kernel: [12400.000] blk_update_request: I/O error, dev sda, sector 1234567
+Jan 15 08:30:00 webserver kernel: [12500.000] kernel: BUG: unable to handle kernel NULL pointer dereference
+Jan 15 09:00:00 webserver sshd[2000]: Accepted publickey for bob from 10.0.0.15 port 55001 ssh2
+Jan 15 09:05:00 webserver sudo[2100]: bob : TTY=pts/1 ; PWD=/root ; USER=root ; COMMAND=/usr/bin/apt-get update
+Jan 15 09:10:00 webserver sshd[2200]: Failed password for root from 198.51.100.5 port 60000 ssh2
+Jan 15 09:10:01 webserver sshd[2200]: Failed password for root from 198.51.100.5 port 60001 ssh2
+Jan 15 09:10:02 webserver sshd[2200]: Failed password for root from 198.51.100.5 port 60002 ssh2
+Jan 15 09:10:03 webserver sshd[2200]: Failed password for root from 198.51.100.5 port 60003 ssh2
+Jan 15 09:10:04 webserver sshd[2200]: Failed password for root from 198.51.100.5 port 60004 ssh2
+Jan 15 09:10:05 webserver sshd[2200]: Failed password for root from 198.51.100.5 port 60005 ssh2
